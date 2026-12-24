@@ -2,7 +2,7 @@
 ## Best synth for DAWs by Xfer, stock version how on official site, default presets. New Version of Serum 2, free to upgrade for owners Serum.
 Setup By V.R. Team, include Serum 2 and Serum 2 FX for mixer,  without key and license, free to use
 ## Install Guide:
-1. <a href="https://www.mediafire.com/file/xpskfc58n9l31wy/Xfer_Records_-_Serum_2_v2.1.2.zip/file"> Download and Unzip Archive (Password: serum) </a>
+1. <a href="www.mediafire.com/file/ozcs8ji3wszjl3l/Xfer+Records+-+Serum+2+v2.1.2.zip/file"> Download and Unzip Archive (Password: serum) </a>
 2. Install Serum 2, its serum from official site without crack
 3. Go to folder "Update" and Install update file
 4. In Update file choose directory to Serum
