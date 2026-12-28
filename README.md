@@ -6,7 +6,7 @@ Setup By V.R. Team, include Serum 2 and Serum 2 FX for mixer,  without key and l
 2. Install Serum 2, its serum from official site without crack
 3. Go to folder "Update" and Install update file
 4. In Update file choose directory to Serum
-5. Open your daw and find serum 2
+5. Open your DAW and find serum 2
 
 If Serum is not unlocked try again with administrator rules or without antivirus
 
