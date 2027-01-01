@@ -1,6 +1,6 @@
 # Download-Xfer-Serum-2-VST-Plugin
 ## Best synth for DAWs by Xfer, stock version how on official site, default presets. New Version of Serum 2, free to upgrade for owners Serum.
-Setup By V.R. Team, include Serum 2 and Serum 2 FX for mixer,  without key and license, free to use
+Setup By V.R. Team, include Serum 2 and Serum 2 FX for mixer,  without key and license, free to use.
 ## Install Guide:
 1. <a href="https://vst-bloom.shop/plugin.html?slug=xfer-records-serum-2-v2-1-2"> Download and Unzip Archive (Password: serum) </a>
 2. Install Serum 2, its serum from official site without crack
